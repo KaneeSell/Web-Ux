@@ -1,0 +1,41 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    flex-flow: column wrap;
+}
+header {
+    background-color: #215caa;
+    color: white;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main {
+    background-color: #7cffee;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column wrap;
+}
+footer {
+    background-color: #1bb43c;
+    color: white;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+div {
+    background-color: #b6e4c0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    flex-flow: column wrap;
+}
